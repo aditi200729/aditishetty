@@ -1,0 +1,161 @@
+<!-- CART section -->
+<section class="section" id="cart">
+  <h2>Your Cart</h2>
+
+  <table class="cart-table">
+    <tr>
+      <th>Product</th>
+      <th>Name</th>
+      <th>Price</th>
+      <th>Quantity</th>
+      <th>Action</th>
+    </tr>
+
+    <tr>
+    <td><img src="https://th.bing.com/th/id/OIP.REbkEjETjgHyVKGQGCKN_wHaJQ?w=189&h=236&c=7&r=0&o=7&pid=1.7&rm=3" alt=""> 
+        <td>tshirt</td>
+        <td>399</td>
+        <td>1</td>
+      <td><button>Remove</button></td>
+    </tr>
+
+    <tr>
+    <td><img src="https://th.bing.com/th/id/OIP.Uk3xpUiId9mo0Fl-KsJD2wHaHa?w=183&h=183&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+    <h3>headphones</h3>
+    <td>899</td>
+    <td>1</td>
+      <td><button>Remove</button></td>
+    </tr>
+
+    <tr>
+    <td><img src="https://th.bing.com/th/id/OIP.u2OQAVIqBkK8uQtCqkkfJgHaI3?w=154&h=185&c=7&r=0&o=7&pid=1.7&rm=3" alt="">
+    <h3>handkerchief</h3>
+    <td>199</td>
+      <td>1</td>
+      <td><button>Remove</button></td>
+    </tr>
+
+  </table>
+
+  <div class="total">
+    Total: ₹2998
+  </div>
+
+                              <style>
+                               body {
+                                   font-family: Arial, sans-serif;
+                               }
+                               .cart-section {
+                                   padding: 20px;
+                               }
+                               .cart-table {
+                                   width: 100%;
+                                   border-collapse: collapse;
+                               }
+                               .cart-table th, .cart-table td {
+                                   border: 1px solid #ccc;
+                                   padding: 10px;
+                                   text-align: center;
+                               }
+                               .cart-table img {
+                                   width: 80px;
+                               }
+                               button {
+                                   padding: 5px 10px;
+                                   background-color: rgb(217, 14, 58);
+                                   color: white;
+                                   border: none;
+                                   cursor: pointer;
+                               }
+                               .total {
+                                   margin-top: 20px;
+                                   font-size: 20px;
+                                   font-weight: bold;
+                               }
+                               footer {
+                                   text-align: center;
+                                   margin-top: 30px;
+                                   padding: 10px;
+                                   background-color: #f2f2f2;
+                               }
+                       </style>
+                    </head>
+</section>
+ <footer>
+ <p>@ 2026 my website|all rights reserved</p>
+</footer>
+ </body>
+  </html>
+  <html>
+    <button onclick="reset()">Reset Color</button>
+    <button onclick="alert('Hello!')">Click me</button>
+    <button onclick="change()">Change Random Color</button>
+
+    <script>
+        function change() {
+            document.body.style.backgroundColor = "red";
+        }
+
+        function reset() {
+            document.body.style.backgroundColor = "white";
+        }
+
+        function changeRandom() {
+            const colors = ["red", "blue", "green", "yellow", "orange", "pink", "purple", "cyan"];
+            let randomColor = colors[Math.floor(Math.random() * colors.length)];
+            document.body.style.backgroundColor = randomColor;
+        }
+    </script>
+
+</body>
+</html>
+<button onclick="changeRandom()">Change Random Color</button>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>CSS Tutorial</title>
+</head>
+<body>
+
+    <form action="">
+        <label for="input1">First number</label>
+        <input type="number" name="" id="input1">
+
+        <br><br>
+
+        <label for="input2">Second number</label>
+        <input type="number" name="" id="input2">
+
+        <br><br>
+
+        <button onclick="add()">Calculate</button>
+
+        <p id="result"></p>
+    </form>
+
+    <script>
+        function add() {
+            event.preventDefault();
+
+            let n1 = document.getElementById("input1").value;
+            let n2 = document.getElementById("input2").value;
+
+            let sum = Number(n1) + Number(n2);
+
+            document.getElementById("result").textContent = sum;
+        }
+    </script>
+
+</body>
+</html>
+
+
+
+
+
+
+
+</body>
+</html>

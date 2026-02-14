@@ -1,0 +1,41 @@
+ 
+    <form style="border: 1px solid black; padding: 20px; width: 350px; 
+background-color:mistyrose; border-radius:"> 
+    <h1 style="font-weight:bold; text-align: center;"> <b>registration form</b></form>
+        <label for="name">name:</label><br>
+    <input  required type="text" id="name" name="name"><br>
+    <label for="email">email:</label><br>
+    <input type="email" id="email"name="email"><br><br>
+    <label for="contact">contact:</label><br>
+    <input type="tel" id="contact"name="contact"><br><br>
+
+    <label for="dob">date of birth:</label><br>
+    <input type="date" id="dob" name="dob"><br><br>
+
+    <label for="address">address:</label><br>
+    <textarea id="address"name="address" rows="4" cols="30"></textarea><br>
+     <br>
+    <label for="gender">gender:</label><br>
+    <input type="radio" id="male" name="gender" value="male">
+    <label for="male">male</label><br>
+    <input type="radio" id="female" name="gender" value="male">
+    <label for="female">female</label><br><br>
+
+    <label for="skills">choose one for learn:</label><br>
+    <select name="skills"id="skills">
+        <option value="HTML">html</option>
+         <option value="CSS">css</option>
+          <option value="JS">js</option>
+          </select>
+            <br>
+            <br>
+    <label for="terms">i agree to the terms and conditions:</label><br>
+    <input required type="checkbox" id="terms" name="terms">
+    <label for="terms">i agree</label><br>
+     <input type="checkbox" id="terms2" name="terms2">
+     <label for="terms2">i am not agree</label>
+     <br><br>
+    <input type="submit" onclick="alert('form submitted')" value="submit">
+</form>
+<br><br>
+<a href="index.html">previous page</a>

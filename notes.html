@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style> {
+  background-color: #f0f0f0;
+}
+
+.box {
+  width: 100px;
+  height: 100px;
+  background-color: hotpink;
+  position: relative;
+  animation-name: moveBox;
+  animation-duration: 3s;
+  animation-iteration-count: infinite;
+}
+
+/* Animation definition */
+@keyframes moveBox {
+  from { left: 0px; }
+  to { left: 300px; }
+}
+</style>
+</head>
+
+<body>
+  <div class="box"></div>
+</body>
+</html>
